@@ -1,9 +1,27 @@
-const btn = document.getElementById("show");
-let get_data = "";
+const questions = document.getElementById("questions");
 
-function showQuiz() {
-    fetch("http://localhost:3000/message")
-        .then(res => res.json())        
-        .then(data => { btn.innerText = data.message });
+
+function addQuestion() {
+    let div = document.createElement("div");
+
+    div.innerHTML = `
+        <hr>
+        <input type="text" placeholder="Frage"></input>
+        <br>
+        <br>
+        <input type="text" placeholder="Richtige Antwort"></input>
+        <br>
+        <br>
+        <input type="text" placeholder="Falsche Antwort"></input>
+        <br>
+        <br>
+        <input type="text" placeholder="Falsche Antwort 2"></input>
+        <br>
+        <br>
+        <input type="text" placeholder="Falsche Antwort 3"></input>
+        <br>
+        <hr>
+    `
+
+    questions.append(div);
 }
-
