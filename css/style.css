@@ -1,0 +1,64 @@
+html, body{
+    margin: 0px;
+    padding: 0px;
+    border-width: 0px;
+    scroll-behavior: smooth;
+        background: linear-gradient(135deg,     /*ein Übergang im Hintergrund */
+        #EAFBE0 0%,    /* alle verschiedenen Grüntöne des Gradients*/
+        #B8EE93 25%,   
+        #7ED957 50%,   
+        #5BB534 75%,   
+        #4FA62E 100%   
+    );
+    /*background-attachment: fixed;    bleibt beim Scrollen stehen */
+    min-height: 100vh;              /* füllt mindestens den ganzen Bildschirm */
+    margin: 0;
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;  
+    align-items: center; 
+}
+
+.logo{
+    margin-top: 5px;
+    height: 60px;
+    justify-content: left;
+}
+
+.settings{
+    margin-top: 5px;
+    float:right;
+    justify-content: right;
+}
+
+.settingsButton{
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: black;            
+    transition: transform 0.4s ease;
+    width: 60px;      /*echte höhe auf der Website */
+    height: 60px;
+}
+
+.settingsButton:hover {
+    transform: rotate(90deg);  /* dreht sich beim Hovern */
+}
+
+.titel{
+    width: 100%;
+    font-size: 100px;
+    text-align: center;
+    padding: 0px;
+    margin: 5px;
+}
+
+.hr{
+    color: black;
+    border-style: solid;
+    border-width: 2px;
+    margin: 15px;
+    border-radius: 2px;
+}
