@@ -13,6 +13,4 @@ window.addEventListener("load", () => {
                     `
                 }
             });
-        
-
     });

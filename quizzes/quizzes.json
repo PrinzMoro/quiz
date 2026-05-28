@@ -23,6 +23,18 @@
                     "fAwnser3": "vielleicht"
                 }
             ]
+        },
+        {
+            "name": "bayer2",
+            "questions": [
+                {
+                    "frage": "Ist der Bayer bekifft",
+                    "tAwnser": "asdasd",
+                    "fAwnser1": "asdads",
+                    "fAwnser2": "asdsad",
+                    "fAwnser3": "dsasad"
+                }
+            ]
         }
     ]
 }

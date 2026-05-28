@@ -81,9 +81,13 @@ html, body{
 
 /*Button zum erstellen der Quizzes*/
 
+.buttons {
+    justify-self: center;
+}
+
 .erstellenButton{
-    height: 260px;
-    width: 260px;
+    height: 660px;
+    width: 460px;
 
     /* Rahmen */
     border: 2px solid white;

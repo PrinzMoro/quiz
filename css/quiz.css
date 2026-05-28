@@ -1,0 +1,89 @@
+html, body{
+    margin: 0px;
+    padding: 0px;
+    border-width: 0px;
+    scroll-behavior: smooth;
+    background-color: #74d68b;
+    /*background-attachment: fixed;    bleibt beim Scrollen stehen */
+    min-height: 100vh;              /* füllt mindestens den ganzen Bildschirm */
+    margin: 0;
+    font-family: 'Segoe UI', Arial, Helvetica, sans-serif;
+}
+
+button {
+    background-color: rgb(50, 191, 97);
+    color: white;
+    padding: 100px;
+    margin: 20px;
+    border: none;
+}
+
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/*Settings rechts oben*/
+.settings{
+    margin-top: 5px;
+    float:right;
+    justify-content: right;
+}
+
+.settingsButton{
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: black;
+    transition: transform 0.4s ease;
+    width: 60px;      /*echte höhe auf der Website */
+    height: 60px;
+}
+
+.settingsButton:hover {
+    transform: rotate(90deg);  /* dreht sich beim Hovern */
+}
+
+/*Titel mitsammt Untertitel*/
+.titel{
+    width: 100%;
+    font-size: 100px;
+    font-weight: 800;
+    text-align: center;
+    color: #ffffff;            
+    letter-spacing: -2px;
+    line-height: 1;
+    padding: 0px;
+    padding-top: 10px;
+    margin: 5px 0;
+}
+
+
+.titel .v2{
+    color: #f6e05e;
+}
+
+
+.untertitel{
+    display: block;
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 6px;
+    color: #ffffff;
+    margin-top: 10px;
+    text-align: center;
+}
+
+/*Umbruch*/
+.hr{
+    border: none;
+    height: 4px;
+    background: linear-gradient(90deg,
+        rgba(255, 255, 255, 0) 0%,
+        rgba(255, 255, 255, 0.85) 50%,
+        rgba(255, 255, 255, 0) 100%);  /*durchsichtig*/
+    margin: 15px;
+    border-radius: 2px;
+}
