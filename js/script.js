@@ -1,14 +1,15 @@
 const div = document.getElementById("quizes");
 
 
-window.addEventListener("load", () => {
-        console.log("Seite wurde geladen");
-        fetch("http://localhost:3000/loadQuiz")
+window.addEventListener("load", () => {    //wird aufgerufen bei jedem refresh
+        console.log("Seite wurde geladen");         
+        //mit Fetch bekommt/sendet man daten ans backend welche im json format gesendet werden es gibt POST und get POST wenn du daten ans Backend senden willst und GET wenn du daten bekommen willst
+        fetch("http://localhost:3000/loadQuiz")    //ist ein fetch der GET Art und bekommt daten vom Backend
             .then(res => res.json())
             .then(data => {
-                const names = data.quizzes.map(q => q.name);
-                for(let i = 0; i < names.length; i++) {
-                    div.innerHTML += `
+                const names = data.quizzes.map(q => q.name);    //die Daten aus dem Backend werden in ein Array verpackt
+                for(let i = 0; i < names.length; i++) {     //Das Array wird durchgegangen und für jedes Element wird ein neuer Button erstellt
+                    div.innerHTML += `                      
                         <button>${names[i]}</button>
                     `
                 }
