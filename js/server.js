@@ -18,6 +18,11 @@ app.post("/save", (req, res) => {
 })
 
 
+app.get("/loadQuiz", (req, res) => {
+    let data = JSON.parse(fs.readFileSync("../quizzes/quizzes.json", "utf8"));
+    res.json(data); 
+})
+
 app.listen(3000, () => {
     console.log("Server gestartet!");
 })

@@ -56,16 +56,10 @@ function saveQuiz() {
             "Content-Type": "application/json"
         },
         body: JSON.stringify({
-            /*
-            quizzes: [
-                {
-                    name: quizName,
-                    questions: questionsArray
-                }
-            ]
-                */
+
             name: quizName,
             questions: questionsArray
         })
     })
+
 }

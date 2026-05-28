@@ -1,3 +1,28 @@
 {
-    "quizzes": []
+    "quizzes": [
+        {
+            "name": "bayer",
+            "questions": [
+                {
+                    "frage": "asdas",
+                    "tAwnser": "asdas",
+                    "fAwnser1": "asdads",
+                    "fAwnser2": "asddsa",
+                    "fAwnser3": "asdads"
+                }
+            ]
+        },
+        {
+            "name": "LeckEier",
+            "questions": [
+                {
+                    "frage": "Ist der Dorfmeister Schwul",
+                    "tAwnser": "ja",
+                    "fAwnser1": "nein",
+                    "fAwnser2": "bisschen",
+                    "fAwnser3": "vielleicht"
+                }
+            ]
+        }
+    ]
 }
