@@ -21,3 +21,4 @@ window.addEventListener("load", () => {    //wird aufgerufen bei jedem refresh
 function redirect(id) {
     window.location.href = `http://127.0.0.1:5500/html/quiz.html?=${id}`;
 }
+
