@@ -25,6 +25,25 @@ function addQuestion() {
     questions.append(div);
 }
 
+function Home() {
+    window.location.href = `http://127.0.0.1:5500/index.html`;
+    }
+
+function check(questions, tanswers, fanswers1, fanswers2, fanswers3) {
+    for (let i = 0; i < questions.length; i++) {
+        if (
+            questions[i].value.trim() === "" ||
+            tanswers[i].value.trim() === "" ||
+            fanswers1[i].value.trim() === "" ||
+            fanswers2[i].value.trim() === "" ||
+            fanswers3[i].value.trim() === ""
+        ) {
+            alert("Don't commit empty inputs!");
+            return false;
+        }
+    }
+    return true;
+}
 
 function saveQuiz() {
 
@@ -38,6 +57,13 @@ function saveQuiz() {
     let fanswer_save2 = document.querySelectorAll(".fAnswer2");
     let fanswer_save3 = document.querySelectorAll(".fAnswer3");
 
+
+
+    if (!check(questions_save, tanswer_save, fanswer_save1, fanswer_save2, fanswer_save3)) {
+        return;
+    }
+
+
      for (let i = 0; i < questions_save.length; i++) {
 
         questionsArray.push({
@@ -50,16 +76,23 @@ function saveQuiz() {
 
     }
 
-    fetch("http://localhost:3000/save", {
-        method: "POST",
-        headers: {
-            "Content-Type": "application/json"
-        },
-        body: JSON.stringify({
+            fetch("http://localhost:3000/save", {
+            method: "POST",
+            headers: {
+                "Content-Type": "application/json"
+            },
+            body: JSON.stringify({
 
-            name: quizName,
-            questions: questionsArray
+                name: quizName,
+                questions: questionsArray
+            })
         })
-    })
+
+        Home()
+        alert("Quiz wurde erstellt!");
+
+    
+
+    
 
 }

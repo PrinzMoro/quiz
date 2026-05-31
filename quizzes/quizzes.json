@@ -1,57 +1,21 @@
 {
     "quizzes": [
         {
-            "name": "bayer",
+            "name": "Puncochar",
             "questions": [
                 {
-                    "frage": "asdas",
-                    "tAwnser": "asdas",
-                    "fAwnser1": "asdads",
-                    "fAwnser2": "asddsa",
-                    "fAwnser3": "asdads"
-                }
-            ]
-        },
-        {
-            "name": "LeckEier",
-            "questions": [
-                {
-                    "frage": "Ist der Dorfmeister Schwul",
-                    "tAwnser": "ja",
-                    "fAwnser1": "nein",
-                    "fAwnser2": "bisschen",
-                    "fAwnser3": "vielleicht"
-                }
-            ]
-        },
-        {
-            "name": "bayer2",
-            "questions": [
-                {
-                    "frage": "Ist der Bayer bekifft",
-                    "tAwnser": "asdasd",
-                    "fAwnser1": "asdads",
-                    "fAwnser2": "asdsad",
-                    "fAwnser3": "dsasad"
-                }
-            ]
-        },
-        {
-            "name": "mayo",
-            "questions": [
-                {
-                    "frage": "test",
-                    "tAwnser": "123",
-                    "fAwnser1": "12345",
-                    "fAwnser2": "1241",
-                    "fAwnser3": "2423"
+                    "frage": "Ist der Puncochar cool",
+                    "tAwnser": "nein",
+                    "fAwnser1": "1",
+                    "fAwnser2": "2",
+                    "fAwnser3": "3"
                 },
                 {
-                    "frage": "asda",
-                    "tAwnser": "341",
-                    "fAwnser1": "6243",
-                    "fAwnser2": "fha",
-                    "fAwnser3": "sdf3"
+                    "frage": "Ist der Punci sehr cool",
+                    "tAwnser": "nein",
+                    "fAwnser1": "1",
+                    "fAwnser2": "2",
+                    "fAwnser3": "3"
                 }
             ]
         }
