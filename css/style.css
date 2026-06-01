@@ -4,7 +4,6 @@ html, body{
     border-width: 0px;
     scroll-behavior: smooth;
     background-color: #2BB24A;
-    /*background-attachment: fixed;    bleibt beim Scrollen stehen */
     min-height: 100vh;              /* füllt mindestens den ganzen Bildschirm */
     margin: 0;
     font-family: 'Segoe UI', Arial, Helvetica, sans-serif;
@@ -35,6 +34,23 @@ html, body{
 
 .settingsButton:hover {
     transform: rotate(90deg);  /* dreht sich beim Hovern */
+}
+
+/*back button für Unterseiten*/
+.back{
+    margin-top: 5px;
+    float:left;
+    justify-content: left;
+}
+
+.backButton{
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: black;
+    transition: transform 0.4s ease;
+    width: 60px;      /*echte höhe auf der Website */
+    height: 60px;
 }
 
 /*Titel mitsammt Untertitel*/
@@ -127,6 +143,8 @@ html, body{
 
 /* Während des Klicks */
 .erstellenButton:active{
-    transform: translateY(1px) scale(0.99);    
-    box-shadow: 0 3px 10px rgba(0,0,0,0.20);
+    transform: translateY(1px) scale(0.99);   /*drückt sich nach klicken rein (kleine animation mit anheben */ 
+    box-shadow: 0 3px 10px rgba(0,0,0,0.20);    /* Schatten bewgt sich mit */
 }
+
+/*footer mit Impressum usw */

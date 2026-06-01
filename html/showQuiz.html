@@ -4,15 +4,31 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <link rel="stylesheet" href="/css/quiz.css">
+    <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
     <body>
     <header>
+        <div class="back">
+            <a href="../index.html">
+                <!--Hier hat der svg die Klasse weil die größe sonst nicht funktioniert und 
+                bei settings der button weil background-color von body sonst nicht greift liegt wahrscheinlich an button / a-->
+                <svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none"
+                    stroke-linecap="round" stroke-linejoin="round" class="backButton">
+                    <path d="M7 4 Q7 3 8 3 L15 3"></path>
+                    <path d="M7 4 L7 20 Q7 21 8 21 L15 21"></path>
+                    <path d="M15 2.5 Q15 2 15.5 2 L18 3 Q18.5 3.2 18.5 3.7 L18.5 20.3 Q18.5 20.8 18 21 L15.5 22 Q15 22 15 21.5 Z"></path>
+                    <circle cx="17" cy="12" r="0.6" fill="currentColor" stroke="none"></circle>
+                <path d="M5 12 L1.5 12"></path>
+                    <path d="M3 10 L1.5 12 L3 14"></path>
+                </svg>
+            </a>
+        </div>
         <div class="settings">
             <button class="settingsButton"> <!--button zum aufrufen der einstellungen-->
+                <!--current color verwendet die in css gesetzte color-->
                 <svg viewBox="0 0 24 24"
-                    stroke="currentColor" stroke-width="2" fill="none"
+                    stroke="currentColor" stroke-width="2" fill="none"  
                     stroke-linecap="round" stroke-linejoin="round">
                     <!-- Es wird ein svg canvas importiert der 24*24 Pixel in svg groß ist svg kann man belibieg groß skalieren es ist immer scharf-->
                     <circle cx="12" cy="12" r="3"></circle> <!-- es wird auf dem svg canvas ein Kreis der 12*12 groß ist gezeichnet-->
@@ -21,11 +37,12 @@
                 </svg>
             </button>
         </div>
+        <h1 class="titel">
+            Kahoot <span class="v2">V2</span>
+        </h1>
+        <h2 class="untertitel">DEINE QUIZZES</h2>
     </header>
-    <h1 class="titel">
-        Kahoot <span class="v2">V2</span>
-    </h1>
-    <h2 class="untertitel">DEIN QUIZ-ERLEBNIS</h2>
+
 
     <hr class="hr">
     <div id="quizes">
