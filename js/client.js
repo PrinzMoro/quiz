@@ -17,7 +17,7 @@ function addQuestion() {
         <br>
         <input type="text" id="f2" class="fAnswer2" placeholder="Falsche Antwort 2"></input>
         <br>
-        <br>
+        <br>S
         <input type="text" id="f3" class="fAnswer3" placeholder="Falsche Antwort 3"></input>
         <br>
         <hr>
@@ -29,7 +29,17 @@ function Home() {
     window.location.href = `http://127.0.0.1:5500/index.html`;
     }
 
-function check(questions, tanswers, fanswers1, fanswers2, fanswers3) {
+function check(quizName, questions, tanswers, fanswers1, fanswers2, fanswers3) {
+    if(quizName.trim() === ""){
+        alert("Don't commit empty inputs!");
+        return false;
+    }
+
+    if( questions.length < 1){
+        alert("Don't add empty Quizzes");
+        return false;
+    }
+    console.log(questions.length);
     for (let i = 0; i < questions.length; i++) {
         if (
             questions[i].value.trim() === "" ||
@@ -59,7 +69,7 @@ function saveQuiz() {
 
 
 
-    if (!check(questions_save, tanswer_save, fanswer_save1, fanswer_save2, fanswer_save3)) {
+    if (!check(quizName, questions_save, tanswer_save, fanswer_save1, fanswer_save2, fanswer_save3)) {
         return;
     }
 

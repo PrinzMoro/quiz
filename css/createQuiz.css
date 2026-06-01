@@ -11,15 +11,6 @@ html, body {
     align-items: center;
 }
 
-#container {
-    background: white;
-    border-radius: 14px;
-    padding: 36px 40px;
-    width: 100%;
-    max-width: 500px;
-    box-shadow: 0 6px 24px rgba(0,0,0,0.12);
-}
-
 .header{
     display: flex;
     justify-content: space-between;
@@ -28,15 +19,13 @@ html, body {
 
 /*Settings rechts oben*/
 .settings{
+    margin-right: 5px;
     margin-top: 5px;
     float:right;
     justify-content: right;
 }
 
-.settingsButton{
-    margin-top: 5px;
-    float:right;
-    justify-content: right;    
+.settingsButton{   
     background: none;
     border: none;
     cursor: pointer;
@@ -52,6 +41,7 @@ html, body {
 
 /*back button für Unterseiten*/
 .back{
+    margin-left: 5px;
     margin-top: 5px;
     float:left;
     justify-content: left;
@@ -118,9 +108,19 @@ input:focus {
     border-color: #2BB24A;
 }
 
-button {
-    margin-top: 16px;
-    margin-right: 10px;
+#container {
+    margin: 0 auto; /*container zentriert sich horizontel selber */
+    background: white;
+    border-radius: 14px;
+    padding: 36px 40px;
+    width: 100%;
+    max-width: 500px;
+    box-shadow: 0 6px 24px rgba(0,0,0,0.12);
+}
+
+#container button {
+    margin-top: 20px;
+    margin-left: 10px;
     padding: 11px 22px;
     font-size: 0.95rem;
     font-weight: 600;
@@ -129,12 +129,12 @@ button {
     cursor: pointer;
 }
 
-button:first-of-type {
+#container button:first-of-type {
     background: #f0f0f0;
     color: #333;
 }
 
-button:last-of-type {
+#container button:last-of-type {
     background: #2BB24A;
     color: white;
 }

@@ -17,6 +17,7 @@ html, body{
 
 /*Settings rechts oben*/
 .settings{
+    margin-right: 5px;
     margin-top: 5px;
     float:right;
     justify-content: right;
@@ -38,6 +39,7 @@ html, body{
 
 /*back button für Unterseiten*/
 .back{
+    margin-left: 5px;
     margin-top: 5px;
     float:left;
     justify-content: left;
@@ -147,4 +149,15 @@ html, body{
     box-shadow: 0 3px 10px rgba(0,0,0,0.20);    /* Schatten bewgt sich mit */
 }
 
-/*footer mit Impressum usw */
+/*footer mit nav für Impressum usw */
+.nav{
+    text-align: center;
+}
+
+.navLink{
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    margin: 5px 10px;
+    font-weight: 600;
+}
