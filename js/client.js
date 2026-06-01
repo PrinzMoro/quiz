@@ -17,7 +17,7 @@ function addQuestion() {
         <br>
         <input type="text" id="f2" class="fAnswer2" placeholder="Falsche Antwort 2"></input>
         <br>
-        <br>S
+        <br>
         <input type="text" id="f3" class="fAnswer3" placeholder="Falsche Antwort 3"></input>
         <br>
         <hr>

@@ -82,6 +82,18 @@
                     "fAwnser3": "fdsa"
                 }
             ]
+        },
+        {
+            "name": "chulo quiz",
+            "questions": [
+                {
+                    "frage": "ist da ayrihofer chulo",
+                    "tAwnser": "ja",
+                    "fAwnser1": "nein",
+                    "fAwnser2": "na ",
+                    "fAwnser3": "jain"
+                }
+            ]
         }
     ]
 }
