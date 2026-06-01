@@ -37,6 +37,23 @@ html, body{
     transform: rotate(90deg);  /* dreht sich beim Hovern */
 }
 
+/*back button für Unterseiten*/
+.back{
+    margin-top: 5px;
+    float:left;
+    justify-content: left;
+}
+
+.backButton{
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: black;
+    transition: transform 0.4s ease;
+    width: 60px;      /*echte höhe auf der Website */
+    height: 60px;
+}
+
 /*Titel mitsammt Untertitel*/
 .titel{
     width: 100%;
