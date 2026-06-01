@@ -12,3 +12,17 @@ main {
 footer {
     text-align: center;
 }
+
+#namen{
+    display: flex;
+    justify-content: space-between;
+    padding: 0 50px;
+}
+#punc{
+    width: 250px;
+    height: auto;
+    border: 4px solid green;
+}
+.bild{
+    text-align: center;
+}
