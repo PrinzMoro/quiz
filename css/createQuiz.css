@@ -150,3 +150,49 @@ input:focus {
     margin: 15px;
     border-radius: 2px;
 }
+
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@800;900&display=swap');
+
+.quiz-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 12px;
+}
+
+.btn-quiz {
+  font-family: 'Nunito', sans-serif;
+  font-weight: 900;
+  font-size: 15px;
+  color: #EAF3DE;
+  background: #639922;
+  border: none;
+  border-radius: 12px;
+  padding: 16px 12px;
+  cursor: pointer;
+  box-shadow: 0 4px 0 #27500A;
+  transition: transform .1s, box-shadow .1s, background .12s;
+  text-align: center;
+  width: 100%;
+}
+
+.btn-quiz:hover {
+  background: #3B6D11;
+  box-shadow: 0 6px 0 #173404;
+  transform: translateY(-2px);
+}
+
+.btn-quiz:active {
+  box-shadow: 0 1px 0 #27500A;
+  transform: translateY(3px);
+}
+
+.btn-quiz:focus-visible {
+  outline: 3px solid #C0DD97;
+  outline-offset: 3px;
+}
+
+.btn-quiz.selected {
+  background: #27500A;
+  box-shadow: 0 2px 0 #173404;
+  color: #C0DD97;
+}

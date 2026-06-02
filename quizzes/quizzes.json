@@ -20,78 +20,50 @@
             ]
         },
         {
-            "name": "78ihf",
+            "name": "test",
             "questions": [
                 {
-                    "frage": "fdsaf",
-                    "tAwnser": "fadf",
-                    "fAwnser1": "fdsa",
-                    "fAwnser2": "fdsa",
-                    "fAwnser3": "fdsa"
+                    "frage": "test",
+                    "tAwnser": "asdads",
+                    "fAwnser1": "dsasda",
+                    "fAwnser2": "sdaasd",
+                    "fAwnser3": "asddas"
                 }
             ]
         },
         {
-            "name": "",
-            "questions": []
-        },
-        {
-            "name": "fsad",
-            "questions": []
-        },
-        {
-            "name": "",
-            "questions": []
-        },
-        {
-            "name": "",
-            "questions": []
-        },
-        {
-            "name": "",
-            "questions": []
-        },
-        {
-            "name": "",
-            "questions": []
-        },
-        {
-            "name": "67",
-            "questions": []
-        },
-        {
-            "name": "78ihf",
-            "questions": []
-        },
-        {
-            "name": "78ihf",
-            "questions": []
-        },
-        {
-            "name": "78ihf",
-            "questions": []
-        },
-        {
-            "name": "67",
+            "name": "asdasdd",
             "questions": [
                 {
-                    "frage": "fdsaf",
-                    "tAwnser": "pay gorn",
-                    "fAwnser1": "sfad",
-                    "fAwnser2": "afs",
-                    "fAwnser3": "fdsa"
+                    "frage": "fSDFD",
+                    "tAwnser": "sdfDSF",
+                    "fAwnser1": "dsfSDF",
+                    "fAwnser2": "dsfDF",
+                    "fAwnser3": "Vsdv"
                 }
             ]
         },
         {
-            "name": "chulo quiz",
+            "name": "asdASDsdSD",
             "questions": [
                 {
-                    "frage": "ist da ayrihofer chulo",
-                    "tAwnser": "ja",
-                    "fAwnser1": "nein",
-                    "fAwnser2": "na ",
-                    "fAwnser3": "jain"
+                    "frage": "GADFGDFG",
+                    "tAwnser": "AFDGAF",
+                    "fAwnser1": "sdfsdf",
+                    "fAwnser2": "gfafdga",
+                    "fAwnser3": "agarag"
+                }
+            ]
+        },
+        {
+            "name": "adfgadfxcybadfrg",
+            "questions": [
+                {
+                    "frage": "hsrg",
+                    "tAwnser": "sgja",
+                    "fAwnser1": "DGWER",
+                    "fAwnser2": "AY<FG",
+                    "fAwnser3": "ggw"
                 }
             ]
         }

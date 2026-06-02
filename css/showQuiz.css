@@ -1,0 +1,145 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    scroll-behavior: smooth;
+    background-color: #2BB24A;
+    min-height: 100vh;
+    font-family: 'Segoe UI', Arial, Helvetica, sans-serif;
+
+    justify-content: center;
+    align-items: center;
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/*Settings rechts oben*/
+.settings{
+    margin-right: 5px;
+    margin-top: 5px;
+    float:right;
+    justify-content: right;
+}
+
+.settingsButton{   
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: black;
+    transition: transform 0.4s ease;
+    width: 60px;      /*echte höhe auf der Website */
+    height: 60px;
+}
+
+.settingsButton:hover {
+    transform: rotate(90deg);  /* dreht sich beim Hovern */
+}
+
+/*back button für Unterseiten*/
+.back{
+    margin-left: 5px;
+    margin-top: 5px;
+    float:left;
+    justify-content: left;
+}
+
+.backButton{
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: black;
+    transition: transform 0.4s ease;
+    width: 60px;      /*echte höhe auf der Website */
+    height: 60px;
+}
+
+/*Titel mitsammt Untertitel*/
+.titel{
+    width: 100%;
+    font-size: 100px;
+    font-weight: 800;
+    text-align: center;
+    color: #ffffff;            
+    letter-spacing: -2px;
+    line-height: 1;
+    padding: 0px;
+    padding-top: 10px;
+    margin: 5px 0;
+}
+
+
+.titel .v2{
+    color: #f6e05e;
+}
+
+
+.untertitel{
+    display: block;
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 6px;
+    color: #ffffff;
+    margin-top: 10px;
+    text-align: center;
+}
+
+h1 {
+    margin: 0 0 24px;
+    font-size: 1.7rem;
+    color: #1a1a1a;
+}
+
+input {
+    width: 100%;
+    padding: 11px 14px;
+    font-size: 1rem;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+    box-sizing: border-box;
+    transition: border-color 0.2s;
+}
+
+input:focus {
+    border-color: #2BB24A;
+}
+
+
+
+/*Umbruch*/
+.hr{
+    border: none;
+    height: 4px;
+    background: linear-gradient(90deg,
+        rgba(255, 255, 255, 0) 0%,
+        rgba(255, 255, 255, 0.85) 50%,
+        rgba(255, 255, 255, 0) 100%);  /*durchsichtig*/
+    margin: 15px;
+    border-radius: 2px;
+}
+
+
+
+.btn-quiz {
+    height: 400px;
+    width: 300px;
+    margin-left: 50px;
+    border: solid;
+    border-color: antiquewhite;
+    border-radius: 15px;
+    font-size: 25px;
+    color: #EAF3DE;
+    background: #32cf57;
+    box-shadow: 0 4px 0 #1dbe43;
+}
+
+.btn-quiz:hover {
+  background: #20af41;
+  box-shadow: 0 6px 0 #173404;
+  transform: translateY(-2px);
+}
+
