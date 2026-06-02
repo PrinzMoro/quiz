@@ -1,0 +1,151 @@
+html, body{
+    margin: 0px;
+    padding: 0px;
+    border-width: 0px;
+    scroll-behavior: smooth;
+    background-color: #2BB24A;
+    /*background-attachment: fixed;    bleibt beim Scrollen stehen */
+    min-height: 100vh;              /* füllt mindestens den ganzen Bildschirm */
+    margin: 0;
+    font-family: 'Segoe UI', Arial, Helvetica, sans-serif;
+    color: white;
+}
+
+
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/*Settings rechts oben*/
+.settings{
+    margin-top: 5px;
+    float:right;
+    justify-content: right;
+}
+
+.settingsButton{
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: black;
+    transition: transform 0.4s ease;
+    width: 60px;      /*echte höhe auf der Website */
+    height: 60px;
+}
+
+.settingsButton:hover {
+    transform: rotate(90deg);  /* dreht sich beim Hovern */
+}
+
+/*Titel mitsammt Untertitel*/
+.titel{
+    width: 100%;
+    font-size: 100px;
+    font-weight: 800;
+    text-align: center;
+    color: #ffffff;            
+    letter-spacing: -2px;
+    line-height: 1;
+    padding: 0px;
+    padding-top: 10px;
+    margin: 5px 0;
+}
+
+
+.titel .v2{
+    color: #f6e05e;
+}
+
+
+.untertitel{
+    display: block;
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 6px;
+    color: #ffffff;
+    margin-top: 10px;
+    text-align: center;
+}
+
+/*Umbruch*/
+.hr{
+    border: none;
+    height: 4px;
+    background: linear-gradient(90deg,
+        rgba(255, 255, 255, 0) 0%,
+        rgba(255, 255, 255, 0.85) 50%,
+        rgba(255, 255, 255, 0) 100%);  /*durchsichtig*/
+    margin: 15px;
+    border-radius: 2px;
+}
+
+
+
+#content {
+    max-width: 700px;
+    margin: 50px auto;
+    padding: 20px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+#content p {
+    font-size: 28px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 30px;
+    color: #ffffff;
+    background: rgba(0, 0, 0, 0.15);
+    padding: 15px 20px;
+    border-radius: 12px;
+    width: 100%;
+}
+
+
+#answers {
+    margin-top: 200px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    width: 100%;
+}
+
+
+.btn-show {
+    height: 120px;
+
+    border: none;
+    border-radius: 15px;
+
+    background: #32cf57;
+    color: white;
+
+    font-size: 20px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: all 0.2s ease;
+
+    box-shadow: 0 5px 0 #1d8f39;
+}
+
+
+.btn-show:hover {
+    transform: translateY(-3px);
+    background: #25b84a;
+    box-shadow: 0 8px 0 #166b2b;
+}
+
+
+.btn-show:active {
+    transform: translateY(0px);
+    box-shadow: 0 3px 0 #166b2b;
+}

@@ -18,54 +18,7 @@
                     "fAwnser3": "3"
                 }
             ]
-        },
-        {
-            "name": "test",
-            "questions": [
-                {
-                    "frage": "test",
-                    "tAwnser": "asdads",
-                    "fAwnser1": "dsasda",
-                    "fAwnser2": "sdaasd",
-                    "fAwnser3": "asddas"
-                }
-            ]
-        },
-        {
-            "name": "asdasdd",
-            "questions": [
-                {
-                    "frage": "fSDFD",
-                    "tAwnser": "sdfDSF",
-                    "fAwnser1": "dsfSDF",
-                    "fAwnser2": "dsfDF",
-                    "fAwnser3": "Vsdv"
-                }
-            ]
-        },
-        {
-            "name": "asdASDsdSD",
-            "questions": [
-                {
-                    "frage": "GADFGDFG",
-                    "tAwnser": "AFDGAF",
-                    "fAwnser1": "sdfsdf",
-                    "fAwnser2": "gfafdga",
-                    "fAwnser3": "agarag"
-                }
-            ]
-        },
-        {
-            "name": "adfgadfxcybadfrg",
-            "questions": [
-                {
-                    "frage": "hsrg",
-                    "tAwnser": "sgja",
-                    "fAwnser1": "DGWER",
-                    "fAwnser2": "AY<FG",
-                    "fAwnser3": "ggw"
-                }
-            ]
         }
+       
     ]
 }

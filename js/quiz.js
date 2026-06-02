@@ -35,7 +35,7 @@ function showQuestion() {
     richtigeAntwort = q.tAwnser;
     antworten.forEach(x => {
         answer.innerHTML += `
-            <button onclick="checkAnswer(this)">${x}</button>
+            <button class="btn-show" onclick="checkAnswer(this)">${x}</button>
         `
     })
     
@@ -52,7 +52,7 @@ function nextQuestion() {
         const content = document.getElementById("content");
         content.innerHTML = `
             <p>Fertig</p>
-            <button onclick="back()">back</button>
+            <button class="btn-show" onclick="back()">back</button>
             <p>True Answers: ${trueAnswers}</p>
         `
 
