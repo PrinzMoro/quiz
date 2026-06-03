@@ -1,11 +1,15 @@
 const questions = document.getElementById("questions");
+const entfernen = document.createElement(`button`);
 
+let questionsCounter = 1;
 
 function addQuestion() {
     let div = document.createElement("div");
 
+    div.id = `question${questionsCounter}`;
+
     div.innerHTML = `
-        <hr>
+        <button id="frageEntfernen" onclick="deleteQuestion(${questionsCounter});"> Frage entfernen</button>        
         <input type="text" id="q1" class="question" placeholder="Frage"></input>
         <br>
         <br>
@@ -23,6 +27,7 @@ function addQuestion() {
         <hr>
     `
     questions.append(div);
+    questionsCounter++;
 }
 
 function Home() {
@@ -54,6 +59,14 @@ function check(quizName, questions, tanswers, fanswers1, fanswers2, fanswers3) {
     }
     return true;
 }
+
+function deleteQuestion(number){
+    let question = document.getElementById(`question${number}`);
+    question.remove();
+}
+
+
+
 
 function saveQuiz() {
 
