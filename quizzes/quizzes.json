@@ -18,7 +18,18 @@
                     "fAwnser3": "3"
                 }
             ]
+        },
+        {
+            "name": "Stefoo",
+            "questions": [
+                {
+                    "frage": "Ist da Steffo cool",
+                    "tAwnser": "Ja",
+                    "fAwnser1": "nein",
+                    "fAwnser2": "nein",
+                    "fAwnser3": "naaa"
+                }
+            ]
         }
-       
     ]
 }
