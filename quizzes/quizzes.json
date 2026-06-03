@@ -20,24 +20,16 @@
             ]
         },
         {
-            "name": "78ihf",
+            "name": "Stefoo",
             "questions": [
                 {
-                    "frage": "fdsaf",
-                    "tAwnser": "fadf",
-                    "fAwnser1": "fdsa",
-                    "fAwnser2": "fdsa",
-                    "fAwnser3": "fdsa"
+                    "frage": "Ist da Steffo cool",
+                    "tAwnser": "Ja",
+                    "fAwnser1": "nein",
+                    "fAwnser2": "nein",
+                    "fAwnser3": "naaa"
                 }
             ]
-        },
-        {
-            "name": "",
-            "questions": []
-        },
-        {
-            "name": "fsad",
-            "questions": []
         }
     ]
 }

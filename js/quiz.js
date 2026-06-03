@@ -35,7 +35,7 @@ function showQuestion() {
     richtigeAntwort = q.tAwnser;
     antworten.forEach(x => {
         answer.innerHTML += `
-            <button onclick="checkAnswer(this)">${x}</button>
+            <button class="btn-show" onclick="checkAnswer(this)">${x}</button>
         `
     })
     
@@ -52,7 +52,7 @@ function nextQuestion() {
         const content = document.getElementById("content");
         content.innerHTML = `
             <p>Fertig</p>
-            <button onclick="Home()">Home</button>
+            <button class="btn-show" onclick="back()">back</button>
             <p>True Answers: ${trueAnswers}</p>
         `
 
@@ -72,6 +72,6 @@ function checkAnswer(btn) {
 }
 
 
-function Home() {
-    window.location.href = `http://127.0.0.1:5500/index.html`;
+function back() {
+    window.location.href = `http://127.0.0.1:5500/html/showQuiz.html`;
 }

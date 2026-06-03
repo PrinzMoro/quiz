@@ -1,11 +1,15 @@
 const questions = document.getElementById("questions");
+const entfernen = document.createElement(`button`);
 
+let questionsCounter = 1;
 
 function addQuestion() {
     let div = document.createElement("div");
 
+    div.id = `question${questionsCounter}`;
+
     div.innerHTML = `
-        <hr>
+        <button id="frageEntfernen" onclick="deleteQuestion(${questionsCounter});"> Frage entfernen</button>        
         <input type="text" id="q1" class="question" placeholder="Frage"></input>
         <br>
         <br>
@@ -23,13 +27,24 @@ function addQuestion() {
         <hr>
     `
     questions.append(div);
+    questionsCounter++;
 }
 
 function Home() {
     window.location.href = `http://127.0.0.1:5500/index.html`;
     }
 
-function check(questions, tanswers, fanswers1, fanswers2, fanswers3) {
+function check(quizName, questions, tanswers, fanswers1, fanswers2, fanswers3) {
+    if(quizName.trim() === ""){
+        alert("Don't commit empty inputs!");
+        return false;
+    }
+
+    if( questions.length < 1){
+        alert("Don't add empty Quizzes");
+        return false;
+    }
+    console.log(questions.length);
     for (let i = 0; i < questions.length; i++) {
         if (
             questions[i].value.trim() === "" ||
@@ -45,6 +60,14 @@ function check(questions, tanswers, fanswers1, fanswers2, fanswers3) {
     return true;
 }
 
+function deleteQuestion(number){
+    let question = document.getElementById(`question${number}`);
+    question.remove();
+}
+
+
+
+
 function saveQuiz() {
 
 
@@ -59,7 +82,7 @@ function saveQuiz() {
 
 
 
-    if (!check(questions_save, tanswer_save, fanswer_save1, fanswer_save2, fanswer_save3)) {
+    if (!check(quizName, questions_save, tanswer_save, fanswer_save1, fanswer_save2, fanswer_save3)) {
         return;
     }
 
