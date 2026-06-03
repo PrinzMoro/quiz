@@ -42,6 +42,18 @@
                     "fAwnser3": "Ja"
                 }
             ]
+        },
+        {
+            "name": "Bin ich sigma",
+            "questions": [
+                {
+                    "frage": "ist da ayrihofer chulo",
+                    "tAwnser": "pay gorn",
+                    "fAwnser1": "sfad",
+                    "fAwnser2": "na ",
+                    "fAwnser3": "jain"
+                }
+            ]
         }
     ]
 }
