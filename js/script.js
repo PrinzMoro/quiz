@@ -1,4 +1,5 @@
 const div = document.getElementById("quizes");
+let neuesQuiz = [];
 
 
 
@@ -13,12 +14,29 @@ window.addEventListener("load", () => {    //wird aufgerufen bei jedem refresh
                     div.innerHTML += `
                         <div id="div${i}">
                             <button class="btn-quiz" onclick ="redirect(${i});">${names[i]}</button>
+                            <button class="deleteButton" onclick="deleteQuiz('${names[i]}', ${i})">delete</button>
                         </div>                      
                         
                     `
                 }
             });
     });
+
+
+function deleteQuiz(name) {
+        
+    fetch("http://localhost:3000/deleteQuiz", {
+        method: "DELETE",
+        headers: {
+            "Content-Type": "application/json"
+        },
+        body: JSON.stringify({ name })
+    });
+
+
+
+            
+}
 
 
 function redirect(id) {
