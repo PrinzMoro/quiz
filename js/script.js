@@ -10,8 +10,11 @@ window.addEventListener("load", () => {    //wird aufgerufen bei jedem refresh
             .then(data => {
                 const names = data.quizzes.map(q => q.name);    //die Daten aus dem Backend werden in ein Array verpackt
                 for(let i = 0; i < names.length; i++) {     //Das Array wird durchgegangen und für jedes Element wird ein neuer Button erstellt
-                    div.innerHTML += `                      
-                        <button class="btn-quiz" onclick ="redirect(${i});">${names[i]}</button>
+                    div.innerHTML += `
+                        <div id="div${i}">
+                            <button class="btn-quiz" onclick ="redirect(${i});">${names[i]}</button>
+                        </div>                      
+                        
                     `
                 }
             });
