@@ -30,6 +30,18 @@
                     "fAwnser3": "naaa"
                 }
             ]
+        },
+        {
+            "name": "Wer ist der Bayer",
+            "questions": [
+                {
+                    "frage": "Ist er schwul",
+                    "tAwnser": "Ja ",
+                    "fAwnser1": "Ja ",
+                    "fAwnser2": "Ja",
+                    "fAwnser3": "Ja"
+                }
+            ]
         }
     ]
 }
