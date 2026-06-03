@@ -1,5 +1,8 @@
 body {
+    text-align: center;
+    color: black;
     min-height: 100vh;
+    font-size: 20px;
     margin: 0;
     display: flex;
     flex-direction: column;
@@ -16,13 +19,12 @@ footer {
 #namen{
     display: flex;
     justify-content: space-between;
-    padding: 0 50px;
+    padding: 0 250px;
 }
-#punc{
+.bilder{
     width: 250px;
     height: auto;
-    border: 4px solid green;
+    border-radius: 10px;
+    border: 2px solid black;
 }
-.bild{
-    text-align: center;
-}
+

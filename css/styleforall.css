@@ -1,0 +1,29 @@
+body {
+    text-align: center;
+    color: black;
+    min-height: 100vh;
+    font-size: 20px;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+footer {
+    text-align: center;
+}
+
+#namen{
+    display: flex;
+    justify-content: space-between;
+    padding: 0 250px;
+}
+.bilder{
+    width: 250px;
+    height: auto;
+    border-radius: 10px;
+    border: 2px solid black;
+}
