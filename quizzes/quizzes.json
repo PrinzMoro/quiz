@@ -1,45 +1,14 @@
 {
     "quizzes": [
         {
-            "name": "Puncochar",
+            "name": "asdasd",
             "questions": [
                 {
-                    "frage": "Ist der Puncochar cool",
-                    "tAwnser": "nein",
-                    "fAwnser1": "1",
-                    "fAwnser2": "2",
-                    "fAwnser3": "3"
-                },
-                {
-                    "frage": "Ist der Punci sehr cool",
-                    "tAwnser": "nein",
-                    "fAwnser1": "1",
-                    "fAwnser2": "2",
-                    "fAwnser3": "3"
-                }
-            ]
-        },
-        {
-            "name": "Stefoo",
-            "questions": [
-                {
-                    "frage": "Ist da Steffo cool",
-                    "tAwnser": "Ja",
-                    "fAwnser1": "nein",
-                    "fAwnser2": "nein",
-                    "fAwnser3": "naaa"
-                }
-            ]
-        },
-        {
-            "name": "Wer ist der Bayer",
-            "questions": [
-                {
-                    "frage": "Ist er schwul",
-                    "tAwnser": "Ja ",
-                    "fAwnser1": "Ja ",
-                    "fAwnser2": "Ja",
-                    "fAwnser3": "Ja"
+                    "frage": "hadfha",
+                    "tAwnser": "afhafh",
+                    "fAwnser1": "adfhafh",
+                    "fAwnser2": "afhadfh",
+                    "fAwnser3": "afdhafh"
                 }
             ]
         },

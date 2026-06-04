@@ -86,6 +86,11 @@ function saveQuiz() {
         return;
     }
 
+    fetch("http://localhost:3000/loadQuiz")
+            .then(res => res.json())
+            .then(data => {
+                console.log(data);
+            });
 
      for (let i = 0; i < questions_save.length; i++) {
 
@@ -111,7 +116,7 @@ function saveQuiz() {
             })
         })
 
-        Home()
+        //Home()
         alert("Quiz wurde erstellt!");
 
     
