@@ -46,7 +46,6 @@ function nextQuestion() {
     if(current_question < questions.length -1) {
         current_question++;
         showQuestion();
-        console.log("2");
     }
     else {
         const content = document.getElementById("content");
@@ -62,11 +61,9 @@ function nextQuestion() {
 
 function checkAnswer(btn) {
     if (btn.textContent === richtigeAntwort) {
-        btn.style.backgroundColor = "green";
         trueAnswers++;
         nextQuestion()
     } else {
-        btn.style.backgroundColor = "red";
         nextQuestion()
     }
 }

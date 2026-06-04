@@ -103,18 +103,18 @@ function saveQuiz() {
         });
 
     }
-
+    
             fetch("http://localhost:3000/save", {
-            method: "POST",
-            headers: {
-                "Content-Type": "application/json"
-            },
-            body: JSON.stringify({
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json"
+                },
+                body: JSON.stringify({
 
-                name: quizName,
-                questions: questionsArray
+                    name: quizName,
+                    questions: questionsArray
+                })
             })
-        })
 
         Home()
         alert("Quiz wurde erstellt!");

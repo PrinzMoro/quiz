@@ -23,7 +23,7 @@ window.addEventListener("load", () => {    //wird aufgerufen bei jedem refresh
 
 
 function deleteQuiz(name) {
-        
+    //Delete aus script.js mit KI
     fetch("http://localhost:3000/deleteQuiz", {
         method: "DELETE",
         headers: {

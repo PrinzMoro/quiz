@@ -23,7 +23,7 @@ KahootV2 ermöglicht es, eigene Quizze zu erstellen, zu speichern und wieder zu 
 
 1. Repository klonen oder herunterladen:
    ```bash
-   git clone https://github.com/dein-username/KahootV2.git
+   git clone https://github.com/PrinzMoro/quiz/
    cd KahootV2
    ```
 
