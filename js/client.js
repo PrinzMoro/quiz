@@ -116,7 +116,7 @@ function saveQuiz() {
             })
         })
 
-        //Home()
+        Home()
         alert("Quiz wurde erstellt!");
 
     
