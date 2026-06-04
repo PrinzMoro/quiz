@@ -17,28 +17,6 @@ html, body {
     align-items: center;
 }
 
-/*Settings rechts oben*/
-.settings{
-    margin-right: 5px;
-    margin-top: 5px;
-    float:right;
-    justify-content: right;
-}
-
-.settingsButton{   
-    background: none;
-    border: none;
-    cursor: pointer;
-    color: white;
-    transition: transform 0.4s ease;
-    width: 60px;      /*echte höhe auf der Website */
-    height: 60px;
-}
-
-.settingsButton:hover {
-    transform: rotate(90deg);  /* dreht sich beim Hovern */
-}
-
 /*back button für Unterseiten*/
 .back{
     margin-left: 5px;
