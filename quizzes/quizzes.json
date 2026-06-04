@@ -1,0 +1,28 @@
+{
+    "quizzes": [
+        {
+            "name": "asdasd",
+            "questions": [
+                {
+                    "frage": "hadfha",
+                    "tAwnser": "afhafh",
+                    "fAwnser1": "adfhafh",
+                    "fAwnser2": "afhadfh",
+                    "fAwnser3": "afdhafh"
+                }
+            ]
+        },
+        {
+            "name": "Bin ich sigma",
+            "questions": [
+                {
+                    "frage": "ist da ayrihofer chulo",
+                    "tAwnser": "pay gorn",
+                    "fAwnser1": "sfad",
+                    "fAwnser2": "na ",
+                    "fAwnser3": "jain"
+                }
+            ]
+        }
+    ]
+}
