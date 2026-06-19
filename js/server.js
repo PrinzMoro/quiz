@@ -1,12 +1,12 @@
 //inkludierungen
-const express = require("express");
+const express = require("express");  // Librarys importieren
 const fs = require("fs");
 const cors = require("cors");
 
-const app = express();
+const app = express(); // Website
 const port = 3000;
 app.use(cors())     //ermöglicht dass mehrere verschiedene ports ohne gegenseitige blockierung genutzt werden können
-app.use(express.json());
+app.use(express.json()); // Datenpakete json gesendet
 
 
 app.post("/save", (req, res) => {
